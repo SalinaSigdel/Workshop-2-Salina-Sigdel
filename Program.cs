@@ -92,7 +92,7 @@ class Program
 
         Dictionary<int, string> fruitDict = new Dictionary<int, string>();
         fruitDict.Add(1, "Kiwi");
-        fruitDict.Add(2, "Banana");
+        fruitDict.Add(2, "Orange");
         fruitDict.Add(3, "Mango");
         fruitDict.Add(4, "DragonFruit");
 
